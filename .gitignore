@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+.vite/
+
+# Lokale Arbeitsnotizen – nicht veröffentlichen
+CLAUDE.md
+elevenlabs-studio-demo.md
+.claude/
