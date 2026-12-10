@@ -1,10 +1,12 @@
 # Color grading in one click
 
-![Demo](docs/demo.gif)
+![Video that shows applying a color grading style to a lake clip, comparing before and after, and adjusting its intensity](docs/demo.gif)
 
- TODO (GitHub Pages / Vercel)
+Try the demo here: [Color Grading Demo](https://julia-zielke.github.io/color-grading-demo/)
 
-A small prototype for two ideas I read about on the website of ElevenLabs Studio. 1. presets that give people the style they want without touching 20 controls and 2. keyboard shortcuts that people coming from Premiere Pro or Final Cut Pro can switch to in one step.
+A small prototype for two ideas I read about on the website of ElevenLabs Studio. 
+- presets that give people the style they want without touching 20 controls 
+- keyboard shortcuts that people coming from Premiere Pro or Final Cut Pro can switch to in one step.
 
 ## Proposal
 
@@ -31,9 +33,6 @@ Transitions, a timeline and undo/redo buttons. None of them are needed to test t
 ### What I would do next
 - Save and share your own presets, including the intensity you like.
 - Render preset previews from the user's own clip.
-
-### How I would launch it
-A 20-second clip: flat footage, one click on a preset, drag intensity down, then switch the shortcut profile to "Premiere Pro-style" and keep editing with J/K/L. The message: "Your style in one click. Your shortcuts in one step."
 
 ## Run locally
 
